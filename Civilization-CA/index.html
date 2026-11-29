@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://wanzhengyan.github.io/California-Coast/">
+  <title>California Coast / 加州海岸</title>
+</head>
+<body>
+  <p><a id="continue" href="/California-Coast/">Continue to California Coast · <span lang="zh-CN">前往加州海岸</span></a></p>
+  <script>
+    const link = document.getElementById('continue');
+    const destination = new URL(link.href);
+    destination.search = location.search;
+    destination.hash = location.hash;
+    link.href = destination.href;
+    location.replace(destination.href);
+  </script>
+</body>
+</html>
